@@ -1,0 +1,2 @@
+yolov8m.pt | FPS: 1.63 | Avg People: 23.01
+yolo11m.pt | FPS: 1.61 | Avg People: 13.57
